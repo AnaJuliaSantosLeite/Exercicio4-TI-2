@@ -21,3 +21,4 @@ i)
 <img width="1874" height="956" alt="image" src="https://github.com/user-attachments/assets/ccdd3552-11b9-401b-975e-95f06ef75be1" />
 
 ii)
+Não é possível fazer esse parâmetro porque ele foi definitivamente desativado pela Microsoft em 30 de junho de 2023
